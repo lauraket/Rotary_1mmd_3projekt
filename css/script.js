@@ -1,3 +1,4 @@
+const soegStatus = document.querySelector(".soeg-status");
 const menuKnap = document.querySelector(".menu-knap");
 const menu = document.querySelector("#hovedmenu");
  const soegKnap = document.querySelector(".soeg-knap");
@@ -6,16 +7,17 @@ const status = document.querySelector(".soeg-status");
 
 if (menuKnap && menu) {
     menuKnap.addEventListener("click", function () {
-        const aaben = menu.classList.toggle("aaben");
+  const aaben = menu.classList.toggle("aaben");
       menuKnap.setAttribute("aria-expanded", aaben);
-        menuKnap.setAttribute("aria-label", aaben ? "Luk menu" : "Åbn menu");
+     
+      menuKnap.setAttribute("aria-label", aaben ? "Luk menu" : "Åbn menu");
     });
 }
 
 if (soegKnap && soegeForm) {
     soegKnap.addEventListener("click", function () {
      const aaben = soegeForm.classList.toggle("aaben");
-        soegKnap.setAttribute("aria-expanded", aaben);
+ soegKnap.setAttribute("aria-expanded", aaben);
         if (aaben) document.querySelector("#soegning").focus();
     });
 }
@@ -29,14 +31,17 @@ if (soegeForm) {
         for (const sektion of sektioner) {
             if (ord && sektion.textContent.toLowerCase().includes(ord)) {
                 sektion.scrollIntoView();
-                status.textContent = "Fandt indhold til: " + ord;
+            soegStatus.textContent = "Fandt indhold til: " + ord;
                 fundet = true;
                 break;
             }
 
                     }
-        if (!fundet) status.textContent = "Ingen resultater. Prøv f.eks. bestyrelse eller udveksling.";
-        status.hidden = false;
+      if (!fundet) soegStatus.textContent = "Ingen resultater. Prøv f.eks. bestyrelse eller udveksling.";
+
+soegStatus.hidden = false;
+       
+      
         soegeForm.classList.remove("aaben");
         soegKnap.setAttribute("aria-expanded", "false");
     });

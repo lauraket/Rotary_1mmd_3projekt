@@ -387,3 +387,88 @@ footer a { color: white; }
 footer a {
     color: white;
 }
+
+@media (min-width: 769px) {
+    body { font-size: clamp(.95rem, 1.2vw, 1.2rem); }
+    h2 { font-size: clamp(1.55rem, 2.75vw, 2.6rem); }
+    .header-top { min-height: 10.8vw; }
+    .logo { font-size: clamp(1.4rem, 2.65vw, 2.65rem); }
+    .logo img { width: clamp(48px, 6.6vw, 95px); }
+    .hero { display: flex; min-height: 33.3vw; }
+    .hero-billede { width: 39.5%; object-position: center; }
+    .hero-tekst {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        padding: 3vw 6vw;
+        font-size: clamp(1.2rem, 2.65vw, 2.6rem);
+        line-height: 1.6;
+    }
+    .hero-tekst li { margin-bottom: .45rem; }
+    .medlemsbanner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5vw;
+        padding: 3vw 15% 3vw 7%;
+        min-height: 16vw;
+    }
+    .medlemsbanner p { width: 58%; margin: 0; font-size: clamp(.9rem, 1.45vw, 1.45rem); }
+    .btn { padding: .75rem 2.5rem; font-size: 1rem; }
+    .fakta {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+        gap: 3vw;
+        padding: 8vw 5% 5vw;
+        min-height: 34.5vw;
+    }
+    .fakta article { width: 28%; max-width: 27ch; }
+    .fakta img { width: 6.5vw; height: 6.5vw; }
+    .fakta h3 { font-size: clamp(1rem, 1.8vw, 1.8rem); }
+    .fakta p { font-size: clamp(.9rem, 1.45vw, 1.4rem); }
+    .bestyrelse { padding: 2vw 0 2vw; }
+    .bestyrelse h2 { margin: 0 5% 1.4vw; }
+    .bestyrelse-scroll { padding: 0 1.2vw 1rem 0; gap: 1.5vw; }
+    .bestyrelse-kort { flex-basis: 17.3%; }
+    .kort-tekst h3, .kort-tekst p { font-size: clamp(.75rem, 1.1vw, 1.05rem); }
+    .udveksling {
+        grid-template-columns: 44% 27% 1fr;
+        gap: .7rem;
+    }
+    .udveksling-tekst {
+        grid-column: auto;
+        align-self: center;
+        padding: 3vw 5vw;
+    }
+    .udveksling h2 { font-size: clamp(1.5rem, 2.6vw, 2.5rem); }
+    .udveksling p { font-size: clamp(.9rem, 1.35vw, 1.3rem); margin: 1rem 0 3vw; }
+    .udveksling > img { min-height: 40.5vw; }
+    .arrangementer { padding: 3vw 5%; }
+    .arrangementer > h2 { text-align: left; }
+    .arrangement-liste {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(4, auto);
+        grid-auto-flow: column;
+        gap: 2vw 3.5vw;
+    }
+    .arrangement time { flex-basis: 7.8vw; min-height: 7.8vw; }
+    .arrangement time strong { font-size: clamp(1.5rem, 2.7vw, 2.75rem); }
+    .arrangement time span { font-size: clamp(.75rem, 1.2vw, 1.1rem); }
+    .arrangement h3 { font-size: clamp(.9rem, 1.55vw, 1.5rem); }
+    .arrangement p { font-size: clamp(.75rem, 1.1vw, 1rem); }
+    footer { padding: 2.5vw 1rem; }
+
+    .medlem-side {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+}
+.medlem-side h1 { font-size: 2rem; color: var(--blaa); }
+.medlem-side h2 { margin-top: 1.8rem; font-size: 1.5rem; }
+.medlem-side p, .medlem-side ol { margin: 1rem 0; }
+.medlem-side .btn { margin-top: .5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
