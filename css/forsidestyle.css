@@ -1,10 +1,28 @@
+:root {
+    --moerkeblaa: #1E2C41;
+    --blaa: #0052A9;
+    --gul: #FFA400;
+    --lyseblaa: #ADF3FF;
+    --hvid: #fff;
+}
+
+@font-face {
+    font-family: "DM Mono";
+    src: url("assets/DMMono.ttf") format("truetype");
+    font-display: swap;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
+    color: var(--moerkeblaa);
+    background: var(--hvid);
+    font-family: "DM Mono", "Courier New", monospace;
+    font-size: 1rem;
+    line-height: 1.5;
 }
+
 
