@@ -25,4 +25,65 @@ body {
     line-height: 1.5;
 }
 
+img{}
 
+h1, h2, h3, p {margin: 0;}
+
+h2 {
+    font-size: 1.75rem;
+    line-height: 1.25;
+}
+
+a, button, input {font: inherit;}
+
+a:focus-visible, button:focus-visible, input:focus-visible,
+.bestyrelse-scroll:focus-visible {
+    outline: 3px solid var(--blaa);
+    outline-offset: 3px;
+}
+header a:focus-visible, header button:focus-visible,
+.udveksling a:focus-visible, footer a:focus-visible {
+    outline-color: var(--gul);
+}
+
+.skjult, .skip-link:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+.skip-link:focus {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 1rem;
+    background: white;
+    z-index: 10;
+}
+
+/*headere og naviga*/
+.header-top {
+    background: var(--moerkeblaa);
+    padding: 1rem 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: .035em;
+}
+
+
+
+.logo img { width: 62px; }
