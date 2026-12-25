@@ -1,3 +1,4 @@
+
 :root {
     --moerkeblaa: #1E2C41;
     --blaa: #0052A9;
@@ -6,13 +7,9 @@
     --hvid: #fff;
 }
 
-@font-face {
-    font-family: "DM Mono";
-    src: url("assets/DMMono.ttf") format("truetype");
-    font-display: swap;
-}
 
-* {
+* 
+{
     box-sizing: border-box;}
 
 body {
@@ -24,7 +21,11 @@ body {
     line-height: 1.5;
 }
 
-img{}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
 
 h1, h2, h3, p {margin: 0;}
 
@@ -265,8 +266,7 @@ nav a:hover, footer a:hover { text-decoration: underline; }
     margin-bottom: 1.25rem;
     text-align: center;
 }
-
-.arrangement-liste {
+.arrangementer-liste {
     display: grid;
     gap: 1.15rem;
 }
@@ -304,40 +304,86 @@ footer {
 }
 
 footer a { color: white; }
-/* Mobilmenuen */
+
+.menu-knap {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: .5rem;
+}
+
+.menu-knap span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: var(--hvid);
+    margin: 5px 0;
+}
+.menu-knap, .soeg-knap, .mobil-profil {
+    display: none;
+}
 @media (max-width: 768px) {
-    .header-top {
-        position: relative;
-        padding: .75rem .8rem;
-        gap: .4rem;
-    }
-    .logo { font-size: .75rem; gap: .35rem; max-width: 55%; }
-    .logo img { width: 40px; }
-    .header-links { gap: .25rem; }
-    .menu-knap, .soeg-knap, .mobil-profil {
+
+    .menu-knap,
+    .soeg-knap,
+    .mobil-profil {
         display: block;
-        border: 0;
-        color: white;
-        background: transparent;
-        text-decoration: none;
-        font-size: 1.6rem;
-        padding: .25rem .45rem;
-        cursor: pointer;
-        line-height: 1.3;
     }
-    .mit-rotary, .soeg, nav { display: none; }
-    nav.aaben { display: flex; flex-direction: column; }
-    nav a { padding: .6rem; }
-    .soeg.aaben {
-        position: absolute;
-        top: 100%;
-        right: 1rem;
-        left: 1rem;
+
+    .mit-rotary {
+        display: none;
+    }
+
+    nav {
+        display: none;
+    }
+
+    nav.aaben {
         display: flex;
-        width: auto;
-        z-index: 2;
-        border: 2px solid var(--blaa);
+        flex-direction: column;
     }
-    .hero-billede { aspect-ratio: 1.52; }
-    .medlemsbanner { min-height: 12.5rem; }
-    .udveksling > img { aspect-ratio: .68; }
+
+    .soeg {
+        display: none;
+    }
+
+    .soeg.aaben {
+        display: flex;
+    }
+
+    .soeg-knap,
+    .mobil-profil {
+        background: none;
+        border: none;
+        color: var(--hvid);
+        font-size: 1.5rem;
+        text-decoration: none;
+        cursor: pointer;
+    }
+}
+.udveksling {
+    background: var(--moerkeblaa);
+    color: var(--hvid);
+    padding: 1.5rem;
+}
+
+.udveksling-tekst {
+    margin-bottom: 1.5rem;
+}
+
+.udveksling h2 {
+    margin-bottom: 1rem;
+}
+
+.udveksling p {
+    margin-bottom: 1rem;
+}
+
+.udveksling img {
+    width: 100%;
+    display: block;
+    margin-bottom: 1rem;
+}
+footer a {
+    color: white;
+}

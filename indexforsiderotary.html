@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Haderslev Rotary klub</title>
-    <link rel="stylesheet" href="forsidestyle.css">
+    <link rel="stylesheet" href="css/forsidestyle.css">
 </head>
 <body>  
     <a class="skip-link" href="#hovedindhold">Gå til sidens indhold</a>
 <header>
-    <div>
-        <a class="" href="indexforsiderotary.html">
+    <div class="header-top">
+        <a class="logo" href="indexforsiderotary.html">
               <img src="" alt="">
         <span>Haderselv Rotary Klub</span>
         </a>
@@ -21,7 +21,8 @@
               <span></span>
         </button>
         <form class="soeg" role="search">
-            <label for="soegning" type="skjult">Søg på hjemmesiden</label>
+           <label for="soegning" class="skjult">
+    Søg på hjemmesiden</label>
             <input id="soegning" type="search" placeholder="Søg" required>
             <button type="submit" aria-label="Søg">&#8981;</button>
         </form>
@@ -31,6 +32,7 @@
       </div>
     </div>
 
+    <p class="soeg-status" role="status" hidden></p>
     <nav id="hovedmenu" aria-label="hovedmenu">
         <a href="indexforsiderotary.html">Hjem</a>
         <a href="https://www.rotary.dk/">Rotary Danmark</a>
@@ -43,10 +45,9 @@
 
 
 <main id="hovedindhold">
-  /*billede og buskab er ved siden af hianden på pc*/  
 <section class="hero" id="om-os" aria-labelledby="forside-titel">
-    <img src="" alt="">
-    <div class="hero"-tekst>
+    <img class="hero-billede" src="" alt="">
+    <div class="hero-tekst">
         <h1 id="forside-titel" class="skjult">Haderselv Rotary Klub</h1>
             <ul>
             <li>Engagerede medlemmer</li>
@@ -61,7 +62,7 @@
     <a class="btn" href="">bliv medlem</a>
 </section>
 
-<section>
+<section class="fakta">
     <h2 id="fakta-titel" class="skjult">Rotary i tal</h2>
     <article>
         <img src="" alt="">
@@ -81,7 +82,6 @@
 
 <section class="bestyrelse" id="bestyrelse">
     <h2>Mød bestyrelsen i Haderslev Roary Klub</h2>
-/*overflow-xxx i css for vandret scrollbar*/
 <div class="bestyrelse-scroll" tabindex="0" role="region" aria-label="bestyrelseskort, rul il højre for at se flere">
     <article class="bestyrelse-kort">
         <img src="assets/bestyrelse-1.webp" alt="">
@@ -121,7 +121,7 @@
 </section>
 
 <section class="udveksling" id="udveksling">
-    <div class="udveksling-tekst"
+    <div class="udveksling-tekst">
         <h2>Har du hørt om vores udvekslingsprogram?</h2>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum atque vitae unde reiciendis maiores vel porro pariatur asperiores dolorum voluptate quis consequatur, minima ipsa hic dolores! Tempore vel quae quisquam.</p>
         <a class="btn btn-blaa" href="https://www.rotary.org/en/our-programs/youth-exchanges">Læs mere</a>
@@ -190,6 +190,6 @@
     </p>
     <p><a href="https://my.rotary.org/en/privacy-policy">Fortrolighedserklæring</a> <a href="https://www.rotary.org/en/privacy-policy">Cookiepolitik</a> <a href="">Kontakt</a></p>
 </footer>
-<script src="script.is"></script>
+<script src="css/script.js"></script>
 </body>
 </html>

@@ -29,14 +29,14 @@ if (soegeForm) {
         for (const sektion of sektioner) {
             if (ord && sektion.textContent.toLowerCase().includes(ord)) {
                 sektion.scrollIntoView();
-               textContent = "Fandt indhold til: " + ord;
+                status.textContent = "Fandt indhold til: " + ord;
                 fundet = true;
                 break;
             }
 
                     }
-        if (!fundet) textContent = "Ingen resultater. Prøv f.eks. bestyrelse eller udveksling.";
-      .hidden = false;
+        if (!fundet) status.textContent = "Ingen resultater. Prøv f.eks. bestyrelse eller udveksling.";
+        status.hidden = false;
         soegeForm.classList.remove("aaben");
         soegKnap.setAttribute("aria-expanded", "false");
     });
